@@ -1,1 +1,41 @@
-[]
+[
+  {
+    "id": "7bb42e8c-566e-47c2-8648-41eaad5e179d",
+    "title": "India",
+    "description": "Jai Hind",
+    "priority": "Low",
+    "tags": [
+      "Nill"
+    ],
+    "created_at": "2025-12-17T07:47:34.375907",
+    "due_date": "2025-12-25T23:59:59.999999",
+    "completed": true,
+    "completed_at": "2025-12-17T08:10:01.615690"
+  },
+  {
+    "id": "256a5836-828f-450b-a6e0-3ac6b244f8d1",
+    "title": "Python",
+    "description": "To do project",
+    "priority": "Medium",
+    "tags": [
+      "As soon as possible"
+    ],
+    "created_at": "2025-12-17T07:59:09.267063",
+    "due_date": "2025-12-20T23:59:59.999999",
+    "completed": false,
+    "completed_at": null
+  },
+  {
+    "id": "41801194-b174-4f3a-91a3-8edafd71e1ec",
+    "title": "Sample",
+    "description": "Something to do today",
+    "priority": "Low",
+    "tags": [
+      "Nothing"
+    ],
+    "created_at": "2025-12-17T08:13:32.798327",
+    "due_date": "2025-12-18T23:59:59.999999",
+    "completed": false,
+    "completed_at": null
+  }
+]
